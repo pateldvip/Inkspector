@@ -268,15 +268,10 @@
   <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
     <div class="max-w-[1440px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
       <div class="flex items-center">
-        <span id="header-brand-link" class="text-lg sm:text-xl tracking-tight leading-none select-none cursor-pointer"><span class="font-extrabold text-slate-900">Ink</span><span class="font-medium text-slate-500">spector</span></span>
+        <span class="text-lg sm:text-xl tracking-tight leading-none select-none"><span class="font-extrabold text-slate-900">Ink</span><span class="font-medium text-slate-500">spector</span></span>
       </div>
 
       <div class="flex items-center gap-2.5">
-        <button id="landing-signin-btn" type="button"
-          class="px-4 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs sm:text-sm font-semibold text-slate-900 transition shadow-2xs">
-          Sign in
-        </button>
-
         <!-- Active User Pill & Sign Out Dropdown -->
         <div id="user-header-controls" class="hidden relative">
           <button id="user-menu-trigger" type="button" aria-expanded="false" aria-haspopup="true"
@@ -304,181 +299,114 @@
     </div>
   </header>
 
-  <!-- LANDING VIEW (Shown before Sign In) -->
-  <main id="landing-view" class="flex-1 flex items-center py-10 sm:py-16 px-4 sm:px-6 bg-gradient-to-b from-slate-50 to-white">
-    <div class="max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-      <!-- Left Hero Copy -->
-      <div class="lg:col-span-6 space-y-5 text-left">
-        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-[1.1]">
-          Turn handwritten answers into structured, actionable feedback.
-        </h1>
-        <p class="text-lg sm:text-xl font-bold italic text-blue-600 tracking-tight">
-          Feedback before the ink dries.
-        </p>
-        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
-          Upload a photo of your handwritten answer. Get feedback on structure, content, and presentation, so your next answer scores higher than the last.
-        </p>
-      </div>
-
-      <!-- Right Sample Evaluation Preview Card -->
-      <div class="lg:col-span-6">
-        <div class="rounded-3xl border border-slate-200/90 bg-white shadow-xl shadow-slate-200/60 p-5 sm:p-6 space-y-4">
-          <div>
-            <div class="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
-              Q. <span class="font-semibold text-slate-700">Discuss the role of the Election Commission in ensuring free and fair elections.</span>
-            </div>
-            <div class="text-xs text-slate-400 mt-1">150 words · 10 marks</div>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-stretch">
-            <!-- Handwritten Lined Paper Subcard -->
-            <div class="ruled-paper-lines rounded-2xl border border-slate-200/80 px-4 py-3.5 shadow-inner flex flex-col justify-start">
-              <p class="font-handwriting text-[21px] leading-[28px] text-slate-800">
-                Art. 324 empowers the ECI to superintend and direct elections. It enforces the <mark class="bg-amber-200/80 text-slate-900 px-1 rounded">Model Code of Conduct</mark> and monitors poll spending. But appointments remain contested.
-              </p>
-            </div>
-
-            <!-- Sample Evaluation Breakdown Subcard -->
-            <div class="rounded-2xl border border-slate-200/80 bg-slate-50/90 p-4 flex flex-col justify-between gap-3.5">
-              <div class="flex items-baseline justify-between gap-2">
-                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Sample Evaluation</span>
-                <div class="flex items-baseline gap-0.5">
-                  <span class="text-2xl font-extrabold text-slate-900 leading-none">6.5</span>
-                  <span class="text-xs font-semibold text-slate-400">/ 10</span>
-                </div>
-              </div>
-
-              <div class="space-y-2.5">
-                <div class="space-y-1">
-                  <div class="flex items-center justify-between text-xs">
-                    <span class="text-slate-600 font-medium">Introduction</span>
-                    <span class="font-bold text-slate-900">Strong</span>
-                  </div>
-                  <div class="h-1.5 w-full rounded-full bg-slate-200 overflow-hidden">
-                    <div class="h-full w-[82%] rounded-full bg-blue-600"></div>
-                  </div>
-                </div>
-
-                <div class="space-y-1">
-                  <div class="flex items-center justify-between text-xs">
-                    <span class="text-slate-600 font-medium">Content depth</span>
-                    <span class="font-bold text-slate-900">Fair</span>
-                  </div>
-                  <div class="h-1.5 w-full rounded-full bg-slate-200 overflow-hidden">
-                    <div class="h-full w-[55%] rounded-full bg-blue-600"></div>
-                  </div>
-                </div>
-
-                <div class="space-y-1">
-                  <div class="flex items-center justify-between text-xs">
-                    <span class="text-slate-600 font-medium">Structure</span>
-                    <span class="font-bold text-slate-900">Good</span>
-                  </div>
-                  <div class="h-1.5 w-full rounded-full bg-slate-200 overflow-hidden">
-                    <div class="h-full w-[72%] rounded-full bg-blue-600"></div>
-                  </div>
-                </div>
-
-                <div class="space-y-1">
-                  <div class="flex items-center justify-between text-xs">
-                    <span class="text-slate-600 font-medium">Conclusion</span>
-                    <span class="font-bold text-amber-600">Missing</span>
-                  </div>
-                  <div class="h-1.5 w-full rounded-full bg-slate-200 overflow-hidden">
-                    <div class="h-full w-[22%] rounded-full bg-amber-600"></div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="rounded-xl bg-blue-50/90 border border-blue-100 p-2.5 text-[11px] leading-snug text-slate-700">
-                <span class="font-bold text-slate-900">Next fix:</span> close with a one-line way forward to lift this answer.
-              </div>
-            </div>
-          </div>
+  <!-- AUTHENTICATION & HERO SPLIT VIEW (2 Horizontal Parts) -->
+  <main id="auth-view" class="flex-1 flex items-center py-8 sm:py-12 px-4 sm:px-6 bg-gradient-to-b from-slate-50 to-white">
+    <div class="max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start lg:items-center">
+      <!-- Left Side: Hero Copy -->
+      <div class="lg:col-span-7 flex flex-col gap-6">
+        <!-- Section 1: Hero Copy -->
+        <div class="space-y-4 text-left">
+          <h1 class="text-3xl sm:text-4xl xl:text-[42px] font-extrabold tracking-tight text-slate-900 leading-[1.12]">
+            Turn handwritten answers into structured, actionable feedback.
+          </h1>
+          <p class="text-base sm:text-lg font-bold italic text-blue-600 tracking-tight">
+            Feedback before the ink dries.
+          </p>
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-xl">
+            Upload a photo of your handwritten answer. Get feedback on structure, content, and presentation, so your next answer scores higher than the last.
+          </p>
         </div>
       </div>
-    </div>
-  </main>
 
-  <!-- AUTHENTICATION VIEW (Login / Register for Students & Master) -->
-  <main id="auth-view" class="hidden flex-1 flex flex-col items-center justify-start pt-10 sm:pt-14 pb-10 px-4 sm:px-6 gap-6">
-    <div class="w-full max-w-md bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-8 space-y-6">
-      <!-- Auth Tabs -->
-      <div class="grid grid-cols-2 p-1 bg-slate-100 rounded-xl">
-        <button id="auth-tab-login" type="button"
-          class="py-2 text-xs font-bold rounded-lg bg-white text-slate-900 shadow-sm transition">
-          Sign In
-        </button>
-        <button id="auth-tab-register" type="button"
-          class="py-2 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition">
-          New Student Registration
-        </button>
+      <!-- Right Side: Login / Registration Card -->
+      <div class="lg:col-span-5 w-full">
+        <div class="w-full max-w-md mx-auto bg-white rounded-3xl border border-slate-200/90 shadow-xl shadow-slate-200/60 p-6 sm:p-8">
+          <!-- Login Form -->
+          <form id="login-form" class="space-y-4">
+            <div class="space-y-1 pb-1">
+              <h2 class="text-2xl font-extrabold tracking-tight text-slate-900">Sign in to your account</h2>
+              <p class="text-xs sm:text-sm text-slate-500">Enter the username and password you registered with.</p>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1.5">Username</label>
+              <input id="login-username" type="text" required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1.5">Password</label>
+              <div class="relative">
+                <input id="login-password" type="password" autocomplete="new-password" required
+                  class="w-full px-4 py-3 pr-16 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+                <button type="button" data-toggle-target="login-password"
+                  class="toggle-password-btn absolute inset-y-0 right-3 flex items-center text-xs font-semibold text-slate-500 hover:text-slate-900">
+                  Show
+                </button>
+              </div>
+              <div class="flex justify-end mt-1.5">
+                <button id="forgot-password-btn" type="button"
+                  class="text-xs font-semibold text-blue-600 hover:text-blue-700 hover:underline transition">
+                  Forgot password?
+                </button>
+              </div>
+            </div>
+            <button id="login-submit-btn" type="submit"
+              class="w-full py-3.5 rounded-full bg-slate-950 text-white text-sm font-semibold hover:bg-slate-800 transition shadow-sm disabled:opacity-60 disabled:cursor-not-allowed">
+              Sign In
+            </button>
+            <p class="text-center text-xs text-slate-500 pt-1">
+              New here?
+              <button id="switch-to-register-btn" type="button" class="font-semibold text-blue-600 hover:text-blue-700 hover:underline">
+                Create a student account
+              </button>
+            </p>
+          </form>
+
+          <!-- Register Form -->
+          <form id="register-form" class="hidden space-y-4">
+            <div class="space-y-1 pb-1">
+              <h2 class="text-2xl font-extrabold tracking-tight text-slate-900">Create your student account</h2>
+              <p class="text-xs sm:text-sm text-slate-500">Set up your login to start getting feedback on your answers.</p>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1.5">Student full name</label>
+              <input id="reg-fullname" type="text" required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1.5">Choose username</label>
+              <input id="reg-username" type="text" required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+              <p class="text-[11px] text-slate-500 mt-1">You will use this to sign in.</p>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1.5">Create password</label>
+              <div class="relative">
+                <input id="reg-password" type="password" required
+                  class="w-full px-4 py-3 pr-16 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+                <button type="button" data-toggle-target="reg-password"
+                  class="toggle-password-btn absolute inset-y-0 right-3 flex items-center text-xs font-semibold text-slate-500 hover:text-slate-900">
+                  Show
+                </button>
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1.5">Confirm password</label>
+              <input id="reg-confirm-password" type="password" required
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+            </div>
+            <button type="submit"
+              class="w-full py-3.5 rounded-full bg-slate-950 text-white text-sm font-semibold hover:bg-slate-800 transition shadow-sm">
+              Create Student Account
+            </button>
+            <p class="text-center text-xs text-slate-500 pt-1">
+              Already registered?
+              <button id="switch-to-login-btn" type="button" class="font-semibold text-blue-600 hover:text-blue-700 hover:underline">
+                Sign in
+              </button>
+            </p>
+          </form>
+        </div>
       </div>
-
-      <!-- Login Form -->
-      <form id="login-form" class="space-y-4">
-        <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1.5">Username</label>
-          <input id="login-username" type="text" required
-            class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1.5">Password</label>
-          <div class="relative">
-            <input id="login-password" type="password" autocomplete="new-password" required
-              class="w-full px-4 py-3 pr-16 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
-            <button type="button" data-toggle-target="login-password"
-              class="toggle-password-btn absolute inset-y-0 right-3 flex items-center text-xs font-semibold text-slate-500 hover:text-slate-900">
-              Show
-            </button>
-          </div>
-        </div>
-        <button id="login-submit-btn" type="submit"
-          class="w-full py-3.5 rounded-full bg-slate-950 text-white text-sm font-semibold hover:bg-slate-800 transition shadow-sm disabled:opacity-60 disabled:cursor-not-allowed">
-          Sign In
-        </button>
-      </form>
-
-      <!-- Register Form -->
-      <form id="register-form" class="hidden space-y-4">
-        <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1.5">Student Full Name</label>
-          <input id="reg-fullname" type="text" required
-            class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1.5">Choose Username</label>
-          <input id="reg-username" type="text" required
-            class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1.5">Create Password</label>
-          <div class="relative">
-            <input id="reg-password" type="password" required
-              class="w-full px-4 py-3 pr-16 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
-            <button type="button" data-toggle-target="reg-password"
-              class="toggle-password-btn absolute inset-y-0 right-3 flex items-center text-xs font-semibold text-slate-500 hover:text-slate-900">
-              Show
-            </button>
-          </div>
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1.5">Confirm Password</label>
-          <div class="relative">
-            <input id="reg-confirm-password" type="password" required
-              class="w-full px-4 py-3 pr-16 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
-            <button type="button" data-toggle-target="reg-confirm-password"
-              class="toggle-password-btn absolute inset-y-0 right-3 flex items-center text-xs font-semibold text-slate-500 hover:text-slate-900">
-              Show
-            </button>
-          </div>
-        </div>
-        <button type="submit"
-          class="w-full py-3.5 rounded-full bg-slate-950 text-white text-sm font-semibold hover:bg-slate-800 transition shadow-sm">
-          Create Student Account
-        </button>
-      </form>
-
     </div>
   </main>
 
@@ -1017,7 +945,7 @@
                 <text x="217" y="676" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Single-File Web Runtime</text>
                 <text x="217" y="697" text-anchor="middle" font-size="10" fill="#475569">Vanilla ES6+ • Tailwind CSS • pdf.js 3.11 • Supabase JS v2</text>
                 <text x="217" y="716" text-anchor="middle" font-size="10" fill="#475569">Modal Delete Confirmations • Bottom-Left Action Toasts</text>
-                <text x="217" y="735" text-anchor="middle" font-size="10" fill="#475569">Personalized @vishal Pitch Easter Egg (vishal-pitch.html)</text>
+                <text x="217" y="735" text-anchor="middle" font-size="10" fill="#475569">Personalized @vimal Pitch Easter Egg (vishal-pitch.html)</text>
                 <text x="217" y="754" text-anchor="middle" font-size="9.5" font-weight="600" fill="#2563eb">Zero build step • Instant static deploy</text>
 
                 <!-- ==================== COLUMN 2: SUPABASE CLOUD ==================== -->
@@ -1146,7 +1074,7 @@
           </details>
         </section>
 
-        <!-- @VISHAL EXCLUSIVE: DVIP'S EDGE PANEL -->
+        <!-- @VIMAL EXCLUSIVE: DVIP'S EDGE PANEL -->
         <section id="vishal-pitch-panel-section" class="hidden bg-white rounded-3xl border border-slate-200/90 shadow-sm overflow-hidden">
           <iframe id="vishal-pitch-frame" src="./vishal-pitch.html" title="Dvip's Edge"
             class="w-full min-h-[82vh] border-0 bg-[#f8fafc]" loading="lazy"></iframe>
@@ -1765,12 +1693,6 @@ CREATE TABLE IF NOT EXISTS public.upsc_submissions (
 
     function updateHeaderControlsVisibility() {
       const userControls = document.getElementById('user-header-controls');
-      const landingSignInBtn = document.getElementById('landing-signin-btn');
-      const landingView = document.getElementById('landing-view');
-      const isOnLanding = Boolean(!currentUser && landingView && !landingView.classList.contains('hidden'));
-      if (landingSignInBtn) {
-        landingSignInBtn.classList.toggle('hidden', !isOnLanding);
-      }
       if (!userControls) return;
       if (currentUser) {
         userControls.classList.remove('hidden');
@@ -1779,18 +1701,50 @@ CREATE TABLE IF NOT EXISTS public.upsc_submissions (
       }
     }
 
-    function openAuthView() {
-      document.getElementById('landing-view')?.classList.add('hidden');
-      document.getElementById('auth-view')?.classList.remove('hidden');
-      updateHeaderControlsVisibility();
-      setTimeout(() => document.getElementById('login-username')?.focus(), 50);
-    }
+    async function handleForgotPassword() {
+      const rawUser = (document.getElementById('login-username')?.value || '').trim();
+      if (!rawUser) {
+        showToast('Please enter your username first.', 'warning');
+        document.getElementById('login-username')?.focus();
+        return;
+      }
 
-    function openLandingView() {
-      if (currentUser) return;
-      document.getElementById('auth-view')?.classList.add('hidden');
-      document.getElementById('landing-view')?.classList.remove('hidden');
-      updateHeaderControlsVisibility();
+      if (!isSupabaseConnected) {
+        try {
+          if (supabaseInitPromise) await supabaseInitPromise;
+          if (!isSupabaseConnected) await initSupabaseConnection();
+        } catch (_) {}
+      }
+
+      let matchedUser = null;
+      if (isSupabaseConnected && supabaseClient) {
+        try {
+          const { data, error } = await supabaseClient
+            .from('upsc_users')
+            .select('username, password')
+            .ilike('username', rawUser);
+          if (!error && Array.isArray(data)) {
+            matchedUser = data.find(u => String(u.username || '').toLowerCase() === rawUser.toLowerCase()) || null;
+          }
+        } catch (_) {}
+      }
+
+      if (!matchedUser) {
+        const localUsers = getLocalUsers();
+        matchedUser = localUsers.find(u => String(u.username || '').toLowerCase() === rawUser.toLowerCase()) || null;
+      }
+
+      if (!matchedUser || !matchedUser.password) {
+        showToast(`No account found for "${rawUser}".`, 'error');
+        return;
+      }
+
+      const passInput = document.getElementById('login-password');
+      if (passInput) {
+        passInput.value = matchedUser.password;
+        passInput.focus();
+      }
+      showToast(`Password pre-filled for @${matchedUser.username}.`, 'success');
     }
 
     async function initSupabaseConnection() {
@@ -1991,15 +1945,33 @@ CREATE TABLE IF NOT EXISTS public.upsc_submissions (
       localUsers.push(newUser);
       saveLocalUsers(localUsers);
 
-      showToast('Student account created!', 'success');
-      setActiveUser(newUser);
+      showToast(`${cleanName} added`, 'success');
+
+      ['reg-fullname', 'reg-username', 'reg-password', 'reg-confirm-password'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      ['reg-password', 'reg-confirm-password'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.type = 'password';
+        const btn = document.querySelector(`[data-toggle-target="${id}"]`);
+        if (btn) btn.textContent = 'Show';
+      });
+
+      const loginUserEl = document.getElementById('login-username');
+      const loginPassEl = document.getElementById('login-password');
+      if (loginUserEl) loginUserEl.value = '';
+      if (loginPassEl) loginPassEl.value = '';
+
+      document.getElementById('register-form')?.classList.add('hidden');
+      document.getElementById('login-form')?.classList.remove('hidden');
+      loginUserEl?.focus();
     }
 
     function setActiveUser(user) {
       currentUser = user;
       localStorage.setItem(SESSION_USER_KEY, JSON.stringify(user));
 
-      document.getElementById('landing-view')?.classList.add('hidden');
       document.getElementById('auth-view').classList.add('hidden');
       document.getElementById('app-view').classList.remove('hidden');
 
@@ -2025,9 +1997,8 @@ CREATE TABLE IF NOT EXISTS public.upsc_submissions (
       const navResources = document.getElementById('nav-tab-resources');
       const vishalEdgeCard = document.getElementById('vishal-edge-card');
       const cleanUsername = String(user.username || '').trim().replace(/^@+/, '').toLowerCase();
-      const cleanFullName = String(user.full_name || '').trim().replace(/^@+/, '').toLowerCase();
-      const isVishal = cleanUsername === 'vishal' || cleanFullName === 'vishal';
-      if (vishalEdgeCard) vishalEdgeCard.classList.toggle('hidden', !isVishal);
+      const isVimal = cleanUsername === 'vimal';
+      if (vishalEdgeCard) vishalEdgeCard.classList.toggle('hidden', !isVimal);
       const masterFilter = document.getElementById('master-student-filter-wrapper');
       const archiveLabel = document.getElementById('nav-archive-label');
       const historyTitle = document.getElementById('history-section-title');
@@ -2088,8 +2059,7 @@ CREATE TABLE IF NOT EXISTS public.upsc_submissions (
         loginPassToggle.textContent = 'Show';
       }
       document.getElementById('app-view').classList.add('hidden');
-      document.getElementById('auth-view').classList.add('hidden');
-      document.getElementById('landing-view')?.classList.remove('hidden');
+      document.getElementById('auth-view').classList.remove('hidden');
       document.getElementById('evaluation-report-section').classList.add('hidden');
       document.body.classList.remove('overflow-hidden');
       updateHeaderControlsVisibility();
@@ -7477,30 +7447,27 @@ ${JSON.stringify(existingClaims)}`;
         setActiveUser(savedSession);
       }
 
-      // Landing <-> Auth Navigation
-      document.getElementById('landing-signin-btn')?.addEventListener('click', openAuthView);
-      document.getElementById('header-brand-link')?.addEventListener('click', openLandingView);
-
-      // Auth Tab Switching
-      const tabLogin = document.getElementById('auth-tab-login');
-      const tabReg = document.getElementById('auth-tab-register');
+      // Auth Form Switching (Sign In <-> Create Student Account) & Forgot Password
       const loginForm = document.getElementById('login-form');
       const regForm = document.getElementById('register-form');
+      const switchToRegBtn = document.getElementById('switch-to-register-btn');
+      const switchToLoginBtn = document.getElementById('switch-to-login-btn');
+      const forgotPassBtn = document.getElementById('forgot-password-btn');
 
-      if (tabLogin && tabReg && loginForm && regForm) {
-        tabLogin.addEventListener('click', () => {
-          tabLogin.className = 'py-2 text-xs font-bold rounded-lg bg-white text-slate-900 shadow-sm transition';
-          tabReg.className = 'py-2 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition';
-          loginForm.classList.remove('hidden');
-          regForm.classList.add('hidden');
-        });
-
-        tabReg.addEventListener('click', () => {
-          tabReg.className = 'py-2 text-xs font-bold rounded-lg bg-white text-slate-900 shadow-sm transition';
-          tabLogin.className = 'py-2 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition';
-          regForm.classList.remove('hidden');
+      if (loginForm && regForm) {
+        switchToRegBtn?.addEventListener('click', () => {
           loginForm.classList.add('hidden');
+          regForm.classList.remove('hidden');
+          document.getElementById('reg-fullname')?.focus();
         });
+
+        switchToLoginBtn?.addEventListener('click', () => {
+          regForm.classList.add('hidden');
+          loginForm.classList.remove('hidden');
+          document.getElementById('login-username')?.focus();
+        });
+
+        forgotPassBtn?.addEventListener('click', handleForgotPassword);
 
         loginForm.addEventListener('submit', async e => {
           e.preventDefault();
